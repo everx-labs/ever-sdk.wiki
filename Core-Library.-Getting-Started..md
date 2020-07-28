@@ -119,7 +119,7 @@ Where:
 - `method` is a method (function) name;
 - `params_json` is a string with JSON representation of method parameters or an empty string if method has no parameters.
 
-You can find all the possible methods in the reference section.
+You can find all the possible methods [in the reference section](https://github.com/tonlabs/TON-SDK/wiki/Core-Library-JSON-API)
 
 The returned value is a handle to an internal structure that holds a response. You must extract responded data and then destroy a response handle.
 
