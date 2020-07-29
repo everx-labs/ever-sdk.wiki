@@ -195,7 +195,7 @@ int main()
 				// Print out a core version
         cout << "version: " << client.request("version", "") << endl;
         client.request("setup", R"(
-					{ "servers": ["cinet.tonlabs.io"] }
+					{ "servers": ["net.ton.dev"] }
 				)");
 
 				// Request and print 50 accounts
@@ -233,7 +233,7 @@ Every context must be initialised before use:
 
 ```cpp
 client.request("setup", R"(
-	{ "servers": ["cinet.tonlabs.io"] }
+	{ "servers": ["net.ton.dev"] }
 )");
 ```
 
