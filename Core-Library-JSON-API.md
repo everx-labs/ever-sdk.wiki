@@ -78,15 +78,9 @@
 
 ### crypto.nacl.box.open
 
-### crypto.keystore.remove
-
 ### crypto.nacl.secret.box
 
 ### crypto.nacl.sign.detached
-
-### crypto.keystore.clear
-
-### crypto.keystore.add
 
 ### crypto.nacl.sign.keypair.fromSecretKey
 
